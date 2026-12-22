@@ -130,7 +130,7 @@ The brand is grounded in real philosophy, not just aesthetics:
 - SyncLink icon
 
 ### Needed
-- Shadow Monarch avatar v2 (see FIVERR-BRIEF.md in this repo)
+- Shadow Monarch avatar v2
 - Logo/emblem (crossed swords ⚔️ or custom mark)
 - Terminal recording theme (dark, consistent)
 - Thumbnail templates for YouTube/TikTok

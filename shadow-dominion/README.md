@@ -24,12 +24,6 @@ This repository section defines the show world, cast, production format, and sup
 - Character sheets, show bible, and production research are available
 - This material is planning-first and intentionally iterative
 
-## What's Inside
-
-- **[Character Sheets](CHARACTER-SHEETS.md)** — Full profiles, abilities, visual concepts, relationship dynamics
-- **[Show Bible](SHOW-BIBLE.md)** — Episode structure, season arc, production pipeline, recurring segments
-- **[Production Research](PODCAST-PRODUCTION-RESEARCH.md)** — Tools, costs, approaches, phased launch strategy
-
 ---
 
 ## The Court
